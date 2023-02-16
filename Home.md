@@ -1,1 +1,1 @@
-Welcome to the i2c_avip wiki!
+Find a pleasant info about I2C here!
