@@ -1,0 +1,1 @@
+Find a pleasant info about I2C here!
